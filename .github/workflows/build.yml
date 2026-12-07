@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: np-complete/book-actions/build@90b5253ffc61e82e07f1f7b1f1933310e4676ba0 # v1
+      - uses: np-complete/book-actions/build@756d5e76ce1d94926ec141998c0230145af0f26a # v1
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: book
