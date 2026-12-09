@@ -11,5 +11,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: np-complete/book-actions/build@756d5e76ce1d94926ec141998c0230145af0f26a # v1
-      - uses: np-complete/book-actions/publish@756d5e76ce1d94926ec141998c0230145af0f26a # v1
+      - uses: np-complete/book-actions/build@173c0d120f464dde77d41e8e14ea8e05873a62dd # v1
+      - uses: np-complete/book-actions/publish@173c0d120f464dde77d41e8e14ea8e05873a62dd # v1
